@@ -239,4 +239,4 @@ Add your demonstration videos here when you are ready. You can upload them to Gi
 
 ## License
 
-No license has been selected for this repository yet. Add a license before presenting the project as open source.
+MIT
