@@ -254,4 +254,4 @@ https://github.com/user-attachments/assets/09d14de0-61e8-494f-bf0c-bab853a226c6
 - This repository contains the robot package, not the generated `build/`, `install/`, or `log/` workspace directories.
 - The map generated during a SLAM session is a separate output. Include the `.yaml` and image map files in the repository only if you want to distribute a sample map.
 - The commands assume the package is named `lidar_robot` and the workspace is `ws_lidar`.
-- The project has been tested in the author's ROS 2 Jazzy environment. Setup details may need adjustment on other ROS 2 distributions or Gazebo versions.
+  
