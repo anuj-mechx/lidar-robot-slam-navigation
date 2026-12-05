@@ -37,7 +37,7 @@ The robot is a custom differential-drive design described in Xacro. Its model in
 
 - Main robot body
 - Two driven wheels
-- A caster wheel
+- A castor wheel
 - LiDAR link and simulated LiDAR sensor
 - Differential-drive system plugin for velocity control and odometry
 
