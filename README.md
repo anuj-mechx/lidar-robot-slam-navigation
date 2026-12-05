@@ -29,6 +29,10 @@ This project brings together a custom robot model, LiDAR sensing, SLAM, and the 
 
 ## Robot model
 
+<p align="center">
+  <img src="assets/robot_model.jpg" width="700" alt="LiDAR Robot Model">
+</p>
+
 The robot is a custom differential-drive design described in Xacro. Its model includes:
 
 - Main robot body
