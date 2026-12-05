@@ -43,6 +43,23 @@ The robot is a custom differential-drive design described in Xacro. Its model in
 
 The current Xacro model defines the body using dimensions of approximately **1.0 m × 0.6 m × 0.3 m** and the wheel radius as **0.15 m**. Check `model/robot.xacro` for the actual model parameters.
 
+## Custom Gazebo World
+
+<p align="center">
+  <img src="assets/gazebo_world.jpg" width="700" alt="Custom Gazebo World">
+</p>
+
+The simulation environment is designed using a custom **Simulation Description Format (SDF)** world file.
+
+The world consists of:
+- Four walls enclosing the environment to form a box-shaped room.
+- A cube-shaped obstacle placed within the room.
+- An additional cuboid-shaped obstacle to introduce variation in the environment geometry.
+
+The obstacles provide a basic environment for testing LiDAR-based mapping, obstacle detection, and autonomous navigation.
+
+The custom world is defined in `model/slam_world.sdf`.
+
 ## Repository structure
 
 ```text
