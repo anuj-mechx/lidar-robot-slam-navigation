@@ -209,12 +209,12 @@ In RViz2, use **2D Goal Pose** to select a destination. Nav2 plans a path and se
 ### SLAM mapping
 
 <!-- Replace the placeholder below with your SLAM mapping video link. -->
-[https://github.com/anuj-mechx/lidar-robot-slam-navigation/blob/main/demo/slam.mp4]
+[<video src="demo/slam.mp4" controls width="100%"></video>]
 
 ### Autonomous navigation
 
 <!-- Replace the placeholder below with your autonomous navigation video link. -->
-[https://github.com/anuj-mechx/lidar-robot-slam-navigation/blob/main/demo/autonomous_navigation.mp4]
+[<video src="demo/autonomous_navigation.mp4" controls width="100%"></video>]
 
 ## Configuration files
 
